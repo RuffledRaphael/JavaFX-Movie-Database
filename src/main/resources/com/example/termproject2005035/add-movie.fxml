@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="500.0" prefWidth="700.0" style="-fx-background-color: linear-gradient(to bottom, #151366, #2c529e);" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.termproject2005035.AddMovieController">
+   <children>
+      <TextField fx:id="movieTitle" layoutX="150.0" layoutY="100.0" prefHeight="25.0" prefWidth="423.0" promptText="Enter the Title of the Movie" />
+      <TextField fx:id="movieYear" layoutX="150.0" layoutY="148.0" prefHeight="25.0" prefWidth="153.0" promptText="Enter the Year of Release" />
+      <TextField fx:id="movieRevenue" layoutX="150.0" layoutY="323.0" prefHeight="25.0" prefWidth="153.0" promptText="Enter Revenue" />
+      <TextField fx:id="movieGenre1" layoutX="150.0" layoutY="198.0" prefHeight="25.0" prefWidth="130.0" promptText="Enter Genre 1" />
+      <TextField fx:id="movieGenre2" layoutX="297.0" layoutY="198.0" prefHeight="25.0" prefWidth="130.0" promptText="Enter Genre 2" />
+      <TextField fx:id="movieGenre3" layoutX="443.0" layoutY="198.0" prefHeight="25.0" prefWidth="130.0" promptText="Enter Genre 3" />
+      <TextField fx:id="movieRunTime" layoutX="150.0" layoutY="242.0" prefHeight="25.0" prefWidth="153.0" promptText="Enter Running Time" />
+      <TextField fx:id="movieBudget" layoutX="150.0" layoutY="283.0" prefHeight="25.0" prefWidth="153.0" promptText="Enter Budget" />
+      <Button layoutX="313.0" layoutY="372.0" mnemonicParsing="false" onAction="#onAddClick" text="Add Movie" />
+      <Button layoutX="306.0" layoutY="423.0" mnemonicParsing="false" onAction="#onBackMenuClick" text="Back to Menu" />
+      <TextField alignment="CENTER_RIGHT" editable="false" layoutX="40.0" layoutY="100.0" prefHeight="25.0" prefWidth="89.0" text="Title" />
+      <TextField alignment="CENTER_RIGHT" editable="false" layoutX="40.0" layoutY="148.0" prefHeight="25.0" prefWidth="89.0" text="Release Year" />
+      <TextField alignment="CENTER_RIGHT" editable="false" layoutX="40.0" layoutY="198.0" prefHeight="25.0" prefWidth="89.0" text="Genre" />
+      <TextField alignment="CENTER_RIGHT" editable="false" layoutX="40.0" layoutY="242.0" prefHeight="25.0" prefWidth="89.0" text="Running Time" />
+      <TextField alignment="CENTER_RIGHT" editable="false" layoutX="40.0" layoutY="283.0" prefHeight="25.0" prefWidth="89.0" text="Budget" />
+      <TextField alignment="CENTER_RIGHT" editable="false" layoutX="40.0" layoutY="323.0" prefHeight="25.0" prefWidth="89.0" text="Revenue" />
+      <Label alignment="CENTER" layoutX="85.0" layoutY="49.0" prefHeight="34.0" prefWidth="153.0" text="Add Movie to" textAlignment="CENTER" textFill="WHITE">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Label>
+      <Label fx:id="labelProduction" layoutX="236.0" layoutY="49.0" prefHeight="34.0" prefWidth="382.0" textFill="WHITE" underline="true">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

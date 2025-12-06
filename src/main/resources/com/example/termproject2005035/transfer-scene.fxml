@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="500.0" prefWidth="700.0" style="-fx-background-color: linear-gradient(to bottom, #151366, #2c529e);" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.termproject2005035.TransferController">
+   <children>
+      <ChoiceBox fx:id="choiceProduction" layoutX="142.0" layoutY="238.0" prefHeight="25.0" prefWidth="208.0" />
+      <ChoiceBox fx:id="choiceMovie" layoutX="142.0" layoutY="189.0" prefHeight="25.0" prefWidth="208.0" />
+      <Button layoutX="306.0" layoutY="434.0" mnemonicParsing="false" onAction="#onBackMenuClick" text="Back to Menu" />
+      <Button layoutX="303.0" layoutY="293.0" mnemonicParsing="false" onAction="#onTransferClick" text="Transfer Movie" />
+      <Label layoutX="33.0" layoutY="192.0" prefHeight="20.0" prefWidth="89.0" text="Select Movie" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font></Label>
+      <Label layoutX="33.0" layoutY="241.0" prefHeight="20.0" prefWidth="89.0" text="Transfer to" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font></Label>
+      <Label layoutX="272.0" layoutY="37.0" text="Transfer Movie" textFill="WHITE">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

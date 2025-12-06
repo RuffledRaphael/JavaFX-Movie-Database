@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="500.0" prefWidth="700.0" style="-fx-background-color: linear-gradient(to bottom, #151366, #2c529e);" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.termproject2005035.MostRecent">
+    <children>
+        <TableView fx:id="table" layoutX="27.0" layoutY="159.0" prefHeight="290.0" prefWidth="646.0">
+            <columns>
+                <TableColumn fx:id="colTitle" prefWidth="192.0" text="Title" />
+                <TableColumn fx:id="colYear" prefWidth="34.0" text="Year" />
+                <TableColumn fx:id="colGenre" prefWidth="198.0" text="Genre" />
+                <TableColumn fx:id="colRunTime" prefWidth="58.0" text="Run Time" />
+                <TableColumn fx:id="colBudget" prefWidth="74.0" text="Budget" />
+                <TableColumn fx:id="colRevenue" prefWidth="88.0" text="Revenue" />
+            </columns>
+        </TableView>
+        <Button layoutX="306.0" layoutY="461.0" mnemonicParsing="false" onAction="#onBackMenuClick" text="Back to Menu" />
+      <Button layoutX="27.0" layoutY="117.0" mnemonicParsing="false" onAction="#onMostRecentClick" prefHeight="25.0" prefWidth="123.0" text="Most Recent" />
+      <Button layoutX="191.0" layoutY="117.0" mnemonicParsing="false" onAction="#onMaxRevClick" prefHeight="25.0" prefWidth="123.0" text="Maximum Revenue" />
+      <Button layoutX="350.0" layoutY="117.0" mnemonicParsing="false" onAction="#onTotalProfitClick" prefHeight="25.0" prefWidth="123.0" text="Total Profit" />
+      <Label fx:id="label" layoutX="27.0" layoutY="69.0" prefHeight="32.0" prefWidth="646.0" text="Option" textFill="WHITE">
+         <font>
+            <Font size="22.0" />
+         </font></Label>
+        <Label fx:id="labelProduction" alignment="CENTER" layoutX="27.0" layoutY="28.0" prefHeight="17.0" prefWidth="646.0" textFill="WHITE">
+         <font>
+            <Font size="24.0" />
+         </font></Label>
+    </children>
+</AnchorPane>

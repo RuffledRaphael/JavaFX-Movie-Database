@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="500.0" prefWidth="700.0" style="-fx-background-color: linear-gradient(to bottom, #151366, #2c529e);" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.termproject2005035.MenuSceneController">
+   <children>
+      <Button layoutX="316.0" layoutY="237.0" mnemonicParsing="false" onAction="#onMostRecentClick" text="Statistics">
+         <font>
+            <Font size="13.0" />
+         </font></Button>
+      <Button layoutX="323.0" layoutY="421.0" mnemonicParsing="false" onAction="#onBackToLoginClick" text="Logout">
+         <font>
+            <Font size="13.0" />
+         </font></Button>
+      <Button layoutX="310.0" layoutY="272.0" mnemonicParsing="false" onAction="#onAddMovieClick" text="Add Movie">
+         <font>
+            <Font size="13.0" />
+         </font></Button>
+      <Button layoutX="300.0" layoutY="307.0" mnemonicParsing="false" onAction="#onTransferClick" text="Transfer Movie">
+         <font>
+            <Font size="13.0" />
+         </font></Button>
+      <Button layoutX="292.0" layoutY="187.0" mnemonicParsing="false" onAction="#onShowAllClick" prefHeight="27.0" prefWidth="120.0" text="Show All Movies">
+         <font>
+            <Font size="13.0" />
+         </font></Button>
+      <Label alignment="CENTER" layoutX="296.0" layoutY="67.0" prefHeight="36.0" prefWidth="112.0" text="Welcome" textFill="WHITE">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Label>
+      <Button layoutX="323.0" layoutY="373.0" mnemonicParsing="false" onAction="#onAboutClick" prefHeight="27.0" prefWidth="59.0" text="About">
+         <font>
+            <Font size="13.0" />
+         </font></Button>
+      <Label fx:id="labelProduction" alignment="CENTER" layoutX="21.0" layoutY="109.0" prefHeight="36.0" prefWidth="661.0" textFill="WHITE" underline="true">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

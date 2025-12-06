@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="500.0" prefWidth="700.0" style="-fx-background-color: linear-gradient(to bottom, #151366, #2c529e);" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.termproject2005035.LoginSceneController">
+   <children>
+      <Button layoutX="325.0" layoutY="286.0" mnemonicParsing="false" onAction="#onLoginClick" text="Login">
+         <font>
+            <Font size="13.0" />
+         </font></Button>
+      <TextField fx:id="logintext" layoutX="179.0" layoutY="228.0" prefHeight="32.0" prefWidth="343.0" promptText="Enter Production Company Name">
+         <font>
+            <Font size="14.0" />
+         </font></TextField>
+      <Button contentDisplay="CENTER" layoutX="305.0" layoutY="426.0" mnemonicParsing="false" onAction="#onExitClick" text="Exit Program" textAlignment="CENTER">
+         <font>
+            <Font size="13.0" />
+         </font></Button>
+      <Label layoutX="95.0" layoutY="111.0" text="Production Company Management System" textFill="WHITE">
+         <font>
+            <Font size="27.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
